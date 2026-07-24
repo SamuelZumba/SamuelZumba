@@ -1,4 +1,4 @@
-<h1 align="center">Samuel Zumba</h1>
+<h1 align="center">Samuel Ferreira Zumba</h1>
 
 <h3 align="center">
 Analista de Dados | Cientista de Dados | SQL | Python | Banco de Dados
