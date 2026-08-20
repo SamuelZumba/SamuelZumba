@@ -1,7 +1,7 @@
 <h1 align="center">Samuel Ferreira Zumba</h1>
 
 <h3 align="center">
-Analista de Dados | Cientista de Dados | SQL | Python | Banco de Dados
+ Python | SQL | Banco de Dados
 </h3>
 
 <p align="center">
