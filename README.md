@@ -2,20 +2,18 @@
 <h1 align="center">Samuel Ferreira Zumba</h1>
 
 <h3 align="center">
-Análise de Dados | Ciência de Dados | Banco de Dados | Python | SQL | BI | IA
+Análise de Dados | Ciência de Dados | Banco de Dados | SQL | Python | BI | IA
 </h3>
 
-<p align="center">
-Transformando dados em informação, conhecimento e soluções.
-</p>
 
 ---
 
 ## Sobre mim
 
-Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) na FATEC Taquaritinga, com foco em Análise e Ciência de Dados, Business Intelligence, programação de bancos de dados e desenvolvimento em Python. Tenho conhecimentos em inteligência artificial e automação, além de experiência prática em projetos de gestão industrial e sistemas empresariais.
+Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Taquaritinga, com foco em **Análise e Ciência de Dados, Business Intelligence, programação de bancos de dados e desenvolvimento em Python**. Tenho conhecimentos em inteligência artificial e automação, além de experiência prática em projetos de gestão industrial e sistemas empresariais.
 
 Busco uma oportunidade de estágio em Tecnologia da Informação para aplicar e ampliar meus conhecimentos, adquirir experiência profissional, contribuir com a equipe e construir minha carreira no mercado de trabalho.
+
 ---
 
 ## Áreas de Atuação e Conhecimentos
@@ -40,17 +38,17 @@ Busco uma oportunidade de estágio em Tecnologia da Informação para aplicar e 
 
 ### Desenvolvimento de Software
 
-- Desenvolvimento de aplicações em Python.
+- Python para análise de dados e desenvolvimento de sistemas.
 - Programação orientada a objetos.
 - Desenvolvimento e integração de APIs.
-- Desenvolvimento de sistemas web.
+- Desenvolvimento de aplicações web.
 - Lógica de programação e resolução de problemas.
 
 ### Inteligência Artificial e Automação
 
 - Inteligência artificial generativa.
 - Aplicação de IA em soluções tecnológicas.
-- Automação de processos.
+- Automação de processos e atividades.
 - Integração de ferramentas e sistemas.
 
 ### Tecnologia da Informação
@@ -89,7 +87,7 @@ Busco uma oportunidade de estágio em Tecnologia da Informação para aplicar e 
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
 </p>
 
-### Desenvolvimento
+### Desenvolvimento de Software
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,fastapi,php,html,css,js"/>
@@ -103,45 +101,49 @@ Busco uma oportunidade de estágio em Tecnologia da Informação para aplicar e 
   <img src="https://img.shields.io/badge/Automação-00897B?style=for-the-badge"/>
 </p>
 
+### Sistemas Empresariais e Computação em Nuvem
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge"/>
+</p>
+
 ### Ferramentas e Ambientes
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,windows"/>
 </p>
 
-### Sistemas Empresariais e Cloud
-
-<p align="left">
-  <img src="https://img.shields.io/badge/SAP-0FAAFF?style=for-the-badge&logo=sap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge"/>
-</p>
-
 ---
 
 ## Projetos em Destaque
 
-### Bee Açaí — Database
+### Bee Açaí — Sistema de Gestão Industrial | Database
 
-Desenvolvimento de um banco de dados relacional voltado à gestão industrial, integrando informações de produção, estoque, rastreabilidade, financeiro e vendas.
+Desenvolvimento de um banco de dados relacional voltado à gestão industrial, integrando informações de produção, estoque, rastreabilidade, perdas, financeiro e vendas.
 
-O projeto contempla modelagem de dados, programação SQL e criação de consultas e views analíticas para apoiar o acompanhamento de indicadores e a tomada de decisões gerenciais.
+O projeto contempla modelagem e programação de bancos de dados, desenvolvimento de consultas SQL, procedimentos armazenados e views analíticas para apoiar o acompanhamento de indicadores e a tomada de decisões gerenciais.
 
-**Tecnologias:** SQL, MySQL, MariaDB e PHP.
+**Competências:** Banco de Dados | SQL | MySQL | MariaDB | Modelagem de Dados | Análise de Dados | Gestão Industrial.
 
-[Confira o projeto](https://github.com/SamuelZumba/FABRICA-BEE-ACAI-DATABASE)
+[Conheça o projeto](https://github.com/SamuelZumba/FABRICA-BEE-ACAI-DATABASE)
 
-### JN Industrial — Sistema de Gestão Industrial
+---
 
-Projeto colaborativo de desenvolvimento de um sistema de gestão industrial, envolvendo controle de pedidos, ordens de produção, etapas produtivas, materiais, rastreabilidade e expedição.
+### JN Industrial — Sistema de Gestão Industrial | Database
 
-O projeto integra programação de bancos de dados, desenvolvimento em Python e estruturação de informações para acompanhamento de processos e indicadores operacionais.
+Projeto colaborativo de desenvolvimento de um sistema de gestão industrial, envolvendo controle de pedidos, ordens de produção, balanceamento de fases produtivas, materiais, rastreabilidade, financeiro e expedição.
 
-**Tecnologias:** Python, SQL, MySQL, FastAPI e SQLite.
+O projeto integra programação de bancos de dados, desenvolvimento em Python e estruturação de informações para análises gerenciais, acompanhamento de indicadores e melhoria dos processos industriais.
+
+**Competências:** Banco de Dados | SQL | MySQL | Python | FastAPI | Modelagem de Dados | Análise de Dados | Gestão Industrial.
+
+---
 
 ### Outros Projetos e Estudos
 
-Desenvolvimento de projetos e atividades práticas relacionados à análise e ciência de dados, visualização de informações, programação, bancos de dados, inteligência artificial e automação.
+Meu portfólio também reúne projetos acadêmicos, atividades práticas e estudos complementares nas áreas de Análise e Ciência de Dados, Business Intelligence, programação de bancos de dados, desenvolvimento de software, Machine Learning, inteligência artificial e automação.
 
 [Explore todos os meus repositórios](https://github.com/SamuelZumba?tab=repositories)
 
@@ -149,19 +151,41 @@ Desenvolvimento de projetos e atividades práticas relacionados à análise e ci
 
 ## Formação Acadêmica
 
-**Análise e Desenvolvimento de Sistemas (ADS)**  
+**Análise e Desenvolvimento de Sistemas (ADS)**
+
 FATEC Taquaritinga  
 Previsão de conclusão: dezembro de 2027.
 
-### Cursos em Andamento
+---
+
+## Cursos em Andamento
 
 - Ciência de Dados — EBAC.
 - SAP — Gacint University.
 
-### Cursos e Certificações
+## Cursos e Certificações
 
 - Inteligência Artificial — EBAC.
 - Profissional 5.0 — Gacint University.
+
+---
+
+## Habilidades Interpessoais
+
+- Capacidade analítica.
+- Resolução de problemas.
+- Visão de processos e negócios.
+- Trabalho em equipe.
+- Comunicação e organização.
+- Proatividade e adaptabilidade.
+- Aprendizado contínuo.
+
+---
+
+## Idiomas
+
+- Português — Nativo.
+- Inglês — Básico.
 
 ---
 
