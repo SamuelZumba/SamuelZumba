@@ -13,12 +13,9 @@ Transformando dados em informação, conhecimento e soluções.
 
 ## Sobre mim
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** na FATEC Taquaritinga, com foco em **Análise e Ciência de Dados, Business Intelligence, programação de bancos de dados e desenvolvimento em Python**.
+Sou estudante de Análise e Desenvolvimento de Sistemas (ADS) na FATEC Taquaritinga, com foco em Análise e Ciência de Dados, Business Intelligence, programação de bancos de dados e desenvolvimento em Python. Tenho conhecimentos em inteligência artificial e automação, além de experiência prática em projetos de gestão industrial e sistemas empresariais.
 
-Possuo conhecimentos em tratamento, análise e visualização de dados, modelagem de bancos relacionais, desenvolvimento de sistemas, Machine Learning, inteligência artificial e automação.
-
-Meu objetivo é desenvolver soluções que integrem dados e tecnologia, contribuindo para a melhoria de processos, a compreensão de negócios e a tomada de decisões.
-
+Busco uma oportunidade de estágio em Tecnologia da Informação para aplicar e ampliar meus conhecimentos, adquirir experiência profissional, contribuir com a equipe e construir minha carreira no mercado de trabalho.
 ---
 
 ## Áreas de Atuação e Conhecimentos
